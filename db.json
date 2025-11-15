@@ -1,0 +1,20 @@
+{
+  "robotics-kits": [
+    {
+      "name": "Rover automo",
+      "id": "KIT-101"
+    },
+    {
+      "id": "KIT-205",
+      "name": "Servo Master"
+    },
+    {
+      "id": "KIT-310",
+      "name": "Nano Rover"
+    },
+    {
+      "id": "KIT-415",
+      "name": "Aero Bot"
+    }
+  ]
+}

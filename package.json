@@ -1,0 +1,23 @@
+{
+  "name": "vue-proyecto",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm-run-all --parallel api web",
+    "api": "json-server --watch db.json --routes routes.json --host 127.0.0.1 --port 8000",
+    "web": "http-server ./ -p 5173 -a 127.0.0.1 -c-1",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "json-server": "^0.17.4",
+    "npm-run-all": "^4.1.5"
+  }
+}
